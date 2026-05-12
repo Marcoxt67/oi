@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FONTES -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="alfabeto.css">
+
+    <!-- JS -->
+    <script src="script.js" defer></script>
+
+    <title>Alfabeto</title>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <div class="logo">🟣 LibrasApp</div>
+
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">🏠 Início</a>
+                <a href="sobre.html">ℹ️ Sobre</a>
+                <a href="alfabeto.html">📚 Alfabeto</a>
+                <a href="sinais.html">🤟 Sinais</a>
+                <a href="vocabulario.html">📖 Vocabulário</a>
+                <a href="pratica.html">🎯 Prática</a>
+                <a href="quiz.html">🧠 Quiz</a>
+                <a href="#">💬 Comunidade</a>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="sobre-hero reveal">
+        <div class="conteudo">
+            <h1>Alfabeto em Libras</h1>
+            <p>
+                O alfabeto em Libras é a base da comunicação.
+                Cada letra possui um sinal correspondente.
+            </p>
+        </div>
+    </section>
+
+    <!-- GRID -->
+    <section class="alfabeto">
+        <div class="alfabeto-grid">
+            <!-- EXEMPLOS -->
+            <div class="letra" data-letra="A" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">A</div>
+            <div class="letra" data-letra="B" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">B</div>
+            <div class="letra" data-letra="C" data-video="https://www.youtube.com/embed/1q7vd8eRiaA">C</div>
+            <div class="letra" data-letra="D" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">D</div>
+            <div class="letra" data-letra="E" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">E</div>
+            <div class="letra" data-letra="F" data-video="https://www.youtube.com/embed/1q7vd8eRiaA">F</div>
+            <div class="letra" data-letra="G" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">G</div>
+            <div class="letra" data-letra="H" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">H</div>
+            <div class="letra" data-letra="I" data-video="https://www.youtube.com/embed/1q7vd8eRiaA">I</div>
+            <div class="letra" data-letra="J" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">J</div>
+            <div class="letra" data-letra="K" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">K</div>
+            <div class="letra" data-letra="L" data-video="https://www.youtube.com/embed/1q7vd8eRiaA">L</div>
+            <div class="letra" data-letra="M" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">M</div>
+            <div class="letra" data-letra="N" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">N</div>
+            <div class="letra" data-letra="O" data-video="https://www.youtube.com/embed/1q7vd8eRiaA">O</div>
+            <div class="letra" data-letra="P" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">P</div>
+            <div class="letra" data-letra="Q" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">Q</div>
+            <div class="letra" data-letra="R" data-video="https://www.youtube.com/embed/1q7vd8eRiaA">R</div>
+            <div class="letra" data-letra="S" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">S</div>
+            <div class="letra" data-letra="T" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">T</div>
+            <div class="letra" data-letra="U" data-video="https://www.youtube.com/embed/1q7vd8eRiaA">U</div>
+            <div class="letra" data-letra="V" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">V</div>
+            <div class="letra" data-letra="W" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">W</div>
+            <div class="letra" data-letra="X" data-video="https://www.youtube.com/embed/1q7vd8eRiaA">X</div>
+            <div class="letra" data-letra="Y" data-video="https://www.youtube.com/embed/U1r7oD6EwG0">Y</div>
+            <div class="letra" data-letra="Z" data-video="https://www.youtube.com/embed/xAM1L3j9DsA">Z</div>
+        
+            </div>
+    </section>
+
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <iframe id="video" src="" frameborder="0" allowfullscreen></iframe>
+
+        <div class="modal-info">
+            <h2 id="titulo"></h2>
+
+            <p><strong>Alfabeto</strong></p>
+
+            <p id="descricao"></p>
+
+            <div class="modal-actions">
+                <button class="btn">⭐ Favoritar</button>
+                <button class="btn">✔ Marcar como aprendido</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h3>🟣 LibrasApp</h3>
+            <p>
+                Plataforma educacional dedicada ao ensino da Língua Brasileira de Sinais.
+                Promovendo inclusão e acessibilidade para todos.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navegação</h4>
+            <a href="#">Sobre Libras</a>
+            <a href="#">Sinais Básicos</a>
+            <a href="#">Prática</a>
+            <a href="#">Alfabeto</a>
+            <a href="#">Vocabulário</a>
+            <a href="#">Quiz</a>
+        </div>
+
+        <div class="footer-community">
+            <h4>Comunidade</h4>
+            <p>
+                Junte-se à nossa comunidade e aprenda junto com outros estudantes de Libras.
+            </p>
+            <a href="#" class="community-link">Acessar Comunidade →</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Feito com ❤️ para promover inclusão</p>
+        <p>© 2026 LibrasApp. Todos os direitos reservados.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

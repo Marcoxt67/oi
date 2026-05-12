@@ -1,0 +1,325 @@
+/* =======================
+   VARIÁVEIS
+======================= */
+:root {
+    --background-color: #F9F9F9;
+    --foreground-color: #151320;
+    --card-color: #FFFFFF;
+    --primary-color: #7430E8;
+    --accent-color: #2EB8A5;
+    --muted-foreground-color: #6B677E;
+    --border-color: #e3e2e9;
+}
+
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--background-color);
+    color: var(--foreground-color);
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    background-color: var(--card-color);
+    padding: 15px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* CONTAINER */
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: relative; /* 🔥 ESSENCIAL */
+}
+
+/* LOGO */
+.logo {
+    font-weight: 600;
+}
+
+/* LINKS DESKTOP */
+.nav-links {
+    display: flex;
+    gap: 12px;
+}
+
+/* LINKS */
+.nav-links a {
+    text-decoration: none;
+    color: var(--foreground-color);
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: 0.25s ease;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.nav-links a.active {
+    background-color: #6B677E;
+    color: white;
+}
+
+/* BOTÃO HAMBURGUER */
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* =======================
+   MOBILE
+======================= */
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+
+        width: 220px;
+        flex-direction: column;
+
+        background: var(--card-color);
+        padding: 15px;
+        border-radius: 12px;
+
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+        display: none;
+        z-index: 9999;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 12px;
+    }
+}
+
+/* CONTEÚDO CENTRAL */
+.conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* HERO */
+.sobre-hero {
+    padding: 80px 20px 40px;
+}
+
+.sobre-hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.sobre-hero p {
+    color: var(--muted-foreground-color);
+}
+
+/* GRID CENTRAL */
+.card-grid {
+    max-width: 1000px;
+    margin: 40px auto 80px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARDS COM TEXTO À ESQUERDA */
+.card {
+    background: var(--card-color);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    text-align: left; /* 👈 aqui muda tudo */
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.pq-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    max-width: 900px;
+    min-height: 250px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #d1bafa;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.25);
+}
+
+.pq-container {
+    max-width: 800px;
+    text-align: left;
+}
+
+/* CURIOSIDADES */
+.curiosidades {
+    max-width: 1000px;
+    margin: 0 auto 80px;
+    padding: 0 20px;
+    text-align: left;
+}
+
+/* ANIMAÇÃO */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: none;
+}
+
+
+/* =======================
+   FOOTER
+======================= */
+.footer {
+    background-color: #F9F9FB;
+    padding: 60px 20px 30px;
+    border-top: 1px solid var(--border-color);
+}
+
+/* CONTAINER */
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+/* BRAND */
+.footer-brand h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    color: var(--muted-foreground-color);
+    font-size: 14px;
+}
+
+/* LINKS */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links h4 {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--muted-foreground-color);
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+/* COMUNIDADE */
+.footer-community h4 {
+    margin-bottom: 10px;
+}
+
+.footer-community p {
+    font-size: 14px;
+    color: var(--muted-foreground-color);
+    margin-bottom: 10px;
+}
+
+.community-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.community-link:hover {
+    text-decoration: underline;
+}
+
+/* PARTE DE BAIXO */
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--muted-foreground-color);
+}
+
+
+
+
+
+
+/* ANIMAÇÃO GLOBAL */
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* estado ativo */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =======================
+   RESPONSIVO
+======================= */
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+}

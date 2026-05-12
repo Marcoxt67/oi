@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="sinais.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+
+    <title>Sinais</title>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <div class="logo">🟣 LibrasApp</div>
+
+            <button class="menu-toggle">☰</button>
+
+            <div class="nav-links">
+                <a href="index.html">🏠 Início</a>
+                <a href="sobre.html">ℹ️ Sobre</a>
+                <a href="alfabeto.html">📚 Alfabeto</a>
+                <a href="sinais.html" class="active">🤟 Sinais</a>
+                <a href="vocabulario.html">📖 Vocabulário</a>
+                <a href="pratica.html">🎯 Prática</a>
+                <a href="quiz.html">🧠 Quiz</a>
+                <a href="#">💬 Comunidade</a>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero reveal">
+        <div class="hero-content">
+            <h1>Sinais em Libras</h1>
+            <p>
+                Aprenda sinais práticos usados no dia a dia. Explore categorias e desenvolva sua comunicação em Libras.
+            </p>
+
+            <input type="text" placeholder="Buscar sinal..." class="search">
+        </div>
+    </section>
+
+    <!-- FILTROS -->
+    <section class="filtros reveal">
+        <button class="filtro active">Todos</button>
+        <button class="filtro">Cumprimentos</button>
+        <button class="filtro">Emoções</button>
+        <button class="filtro">Objetos</button>
+        <button class="filtro">Dia a dia</button>
+        <button class="filtro">Favoritos</button>
+    </section>
+
+    <!-- GRID -->
+    <section class="sinais">
+        <div class="sinais-grid">
+
+            <div class="card reveal reveal-left">
+                <div class="card-top">👋</div>
+                <div class="card-body">
+                    <h3>Olá</h3>
+                    <p>Movimento da mão aberta indicando cumprimento.</p>
+                    <span class="nivel iniciante">Iniciante</span>
+                </div>
+            </div>
+
+            <div class="card reveal reveal-right">
+                <div class="card-top">🙏</div>
+                <div class="card-body">
+                    <h3>Obrigado</h3>
+                    <p>Mão indo do queixo para frente.</p>
+                    <span class="nivel iniciante">Iniciante</span>
+                </div>
+            </div>
+
+            <div class="card reveal reveal-left">
+                <div class="card-top">❤️</div>
+                <div class="card-body">
+                    <h3>Amor</h3>
+                    <p>Braços cruzados sobre o peito.</p>
+                    <span class="nivel iniciante">Iniciante</span>
+                </div>
+            </div>
+
+            <div class="card reveal reveal-right">
+                <div class="card-top">😡</div>
+                <div class="card-body">
+                    <h3>Raiva</h3>
+                    <p>Mãos em tensão com expressão facial.</p>
+                    <span class="nivel intermediario">Inter.</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h3>🟣 LibrasApp</h3>
+            <p>
+                Plataforma educacional dedicada ao ensino da Língua Brasileira de Sinais.
+                Promovendo inclusão e acessibilidade para todos.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navegação</h4>
+            <a href="#">Sobre Libras</a>
+            <a href="#">Sinais Básicos</a>
+            <a href="#">Prática</a>
+            <a href="#">Alfabeto</a>
+            <a href="#">Vocabulário</a>
+            <a href="#">Quiz</a>
+        </div>
+
+        <div class="footer-community">
+            <h4>Comunidade</h4>
+            <p>
+                Junte-se à nossa comunidade e aprenda junto com outros estudantes de Libras.
+            </p>
+            <a href="#" class="community-link">Acessar Comunidade →</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Feito com ❤️ para promover inclusão</p>
+        <p>© 2026 LibrasApp. Todos os direitos reservados.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

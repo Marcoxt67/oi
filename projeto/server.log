@@ -1,0 +1,45 @@
+[2026-05-12T18:19:40.824Z] INFO Requisição GET / user=- ip=::1 path=/
+[2026-05-12T18:19:40.900Z] INFO Requisição GET /style.css user=- ip=::1 path=/style.css
+[2026-05-12T18:19:40.907Z] INFO Requisição GET /script.js user=- ip=::1 path=/script.js
+[2026-05-12T18:19:40.943Z] INFO Requisição GET /api/me user=- ip=::1 path=/api/me
+[2026-05-12T18:19:40.949Z] WARN Acesso não autorizado ou sessão expirada user=- ip=::1 path=/api/me
+[2026-05-12T18:19:42.008Z] INFO Requisição GET /favicon.ico user=- ip=::1 path=/favicon.ico
+[2026-05-12T18:19:50.354Z] INFO Requisição GET /api/session-check user=- ip=::1 path=/api/session-check
+[2026-05-12T18:19:50.359Z] WARN Acesso não autorizado ou sessão expirada user=- ip=::1 path=/api/session-check
+[2026-05-12T18:42:45.585Z] INFO Request GET / user=- ip=::1 path=/
+[2026-05-12T18:42:45.653Z] INFO Request GET /style.css user=- ip=::1 path=/style.css
+[2026-05-12T18:42:45.661Z] INFO Request GET /script.js user=- ip=::1 path=/script.js
+[2026-05-12T18:42:45.676Z] INFO Request GET /api/me user=- ip=::1 path=/api/me
+[2026-05-12T18:42:45.681Z] WARN Unauthorized access or session expired user=- ip=::1 path=/api/me
+[2026-05-12T18:42:51.013Z] INFO Request GET /perfil.html user=- ip=::1 path=/perfil.html
+[2026-05-12T18:42:51.054Z] INFO Request GET /perfil.js user=- ip=::1 path=/perfil.js
+[2026-05-12T18:42:51.059Z] INFO Request GET /perfil.css user=- ip=::1 path=/perfil.css
+[2026-05-12T18:42:51.080Z] INFO Request GET /api/me user=- ip=::1 path=/api/me
+[2026-05-12T18:42:51.085Z] WARN Unauthorized access or session expired user=- ip=::1 path=/api/me
+[2026-05-12T18:42:51.128Z] INFO Request GET /login.html user=- ip=::1 path=/login.html
+[2026-05-12T18:42:51.168Z] INFO Request GET /login.js user=- ip=::1 path=/login.js
+[2026-05-12T18:42:51.172Z] INFO Request GET /login.css user=- ip=::1 path=/login.css
+[2026-05-12T18:43:11.558Z] INFO Request POST /api/register user=- ip=::1 path=/api/register
+[2026-05-12T18:43:11.630Z] INFO User registered successfully user=1 ip=::1 path=/api/register
+[2026-05-12T18:43:38.708Z] INFO Request POST /api/login user=- ip=::1 path=/api/login
+[2026-05-12T18:43:38.779Z] INFO Login successful user=1 ip=::1 path=/api/login
+[2026-05-12T18:43:40.317Z] INFO Request GET /index.html user=- ip=::1 path=/index.html
+[2026-05-12T18:43:40.355Z] INFO Request GET /style.css user=- ip=::1 path=/style.css
+[2026-05-12T18:43:40.361Z] INFO Request GET /script.js user=- ip=::1 path=/script.js
+[2026-05-12T18:43:40.376Z] INFO Request GET /api/me user=- ip=::1 path=/api/me
+[2026-05-12T18:43:46.186Z] INFO Request GET /perfil.html user=- ip=::1 path=/perfil.html
+[2026-05-12T18:43:46.224Z] INFO Request GET /perfil.js user=- ip=::1 path=/perfil.js
+[2026-05-12T18:43:46.234Z] INFO Request GET /perfil.css user=- ip=::1 path=/perfil.css
+[2026-05-12T18:43:46.250Z] INFO Request GET /api/me user=- ip=::1 path=/api/me
+[2026-05-12T18:47:27.258Z] INFO Request POST /api/profile user=- ip=::1 path=/api/profile
+[2026-05-12T18:47:27.272Z] INFO Profile updated successfully user=1 ip=::1 path=/api/profile
+[2026-05-12T18:47:36.427Z] INFO Request POST /api/profile user=- ip=::1 path=/api/profile
+[2026-05-12T18:47:36.443Z] INFO Profile updated successfully user=1 ip=::1 path=/api/profile
+[2026-05-12T18:48:12.861Z] INFO Request POST /api/profile user=- ip=::1 path=/api/profile
+[2026-05-12T18:48:12.873Z] INFO Profile updated successfully user=1 ip=::1 path=/api/profile
+[2026-05-12T18:48:15.301Z] INFO Request POST /api/profile user=- ip=::1 path=/api/profile
+[2026-05-12T18:48:15.310Z] INFO Profile updated successfully user=1 ip=::1 path=/api/profile
+[2026-05-12T18:48:19.485Z] INFO Request POST /api/profile user=- ip=::1 path=/api/profile
+[2026-05-12T18:48:19.496Z] INFO Profile updated successfully user=1 ip=::1 path=/api/profile
+[2026-05-12T18:48:24.274Z] INFO Request POST /api/profile user=- ip=::1 path=/api/profile
+[2026-05-12T18:48:24.286Z] INFO Profile updated successfully user=1 ip=::1 path=/api/profile

@@ -1,0 +1,399 @@
+/* =======================
+   VARIÁVEIS
+======================= */
+:root {
+    --background-color: #F9F9F9;
+    --foreground-color: #151320;
+    --card-color: #FFFFFF;
+    --primary-color: #7430E8;
+    --secondary-color: #eeedf2;
+    --accent-color: #2EB8A5;
+    --muted-foreground-color: #6B677E;
+    --border-color: #e3e2e9;
+}
+
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--background-color);
+    color: var(--foreground-color);
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    background-color: var(--card-color);
+    padding: 15px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* CONTAINER */
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: relative; /* 🔥 ESSENCIAL */
+}
+
+/* LOGO */
+.logo {
+    font-weight: 600;
+}
+
+/* LINKS DESKTOP */
+.nav-links {
+    display: flex;
+    gap: 12px;
+}
+
+/* LINKS */
+.nav-links a {
+    text-decoration: none;
+    color: var(--foreground-color);
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: 0.25s ease;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.nav-links a.active {
+    background-color: #6B677E;
+    color: white;
+}
+
+/* BOTÃO HAMBURGUER */
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* =======================
+   MOBILE
+======================= */
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+
+        width: 220px;
+        flex-direction: column;
+
+        background: var(--card-color);
+        padding: 15px;
+        border-radius: 12px;
+
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+        display: none;
+        z-index: 9999;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 12px;
+    }
+}
+
+/* =======================
+   HERO
+======================= */
+.hero {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px 30px;
+}
+
+.hero-content {
+    max-width: 700px;
+    width: 100%;
+    text-align: left;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif; /* 👈 faltava fallback */
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: var(--muted-foreground-color);
+}
+
+/* =======================
+   BUSCA
+======================= */
+.search {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    outline: none;
+}
+
+.search:focus {
+    border-color: var(--primary-color);
+}
+
+/* =======================
+   FILTROS
+======================= */
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.filtro {
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: var(--secondary-color);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filtro:hover {
+    background: var(--accent-color);
+    color: white;
+}
+
+.filtro.active {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+}
+
+/* =======================
+   GRID
+======================= */
+.sinais {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.sinais-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* =======================
+   CARD
+======================= */
+.card {
+    background: var(--card-color);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* TOPO */
+.card-top {
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    background: var(--secondary-color);
+}
+
+/* CONTEÚDO */
+.card-body {
+    padding: 15px;
+}
+
+.card-body h3 {
+    margin: 5px 0;
+}
+
+.card-body p {
+    font-size: 14px;
+    color: var(--muted-foreground-color);
+}
+
+/* TAG NÍVEL */
+.nivel {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 10px;
+}
+
+.iniciante {
+    background: #E8F8F5;
+    color: var(--accent-color);
+}
+
+.intermediario {
+    background: #EEEAFB;
+    color: var(--primary-color);
+}
+
+/* =======================
+   FOOTER
+======================= */
+.footer {
+    background-color: #F9F9FB;
+    padding: 60px 20px 30px;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.footer-brand h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    color: var(--muted-foreground-color);
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links h4 {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--muted-foreground-color);
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+.footer-community h4 {
+    margin-bottom: 10px;
+}
+
+.footer-community p {
+    font-size: 14px;
+    color: var(--muted-foreground-color);
+    margin-bottom: 10px;
+}
+
+.community-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.community-link:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--muted-foreground-color);
+}
+
+/* =======================
+   ANIMAÇÃO REVEAL
+======================= */
+
+/* estado inicial */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease;
+    will-change: transform, opacity;
+}
+
+/* quando aparece */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* variações (opcional, mas deixa bonito) */
+.reveal-left {
+    transform: translateX(-40px);
+}
+
+.reveal-right {
+    transform: translateX(40px);
+}
+
+.reveal-zoom {
+    transform: scale(0.9);
+}
+
+/* quando ativa */
+.reveal-left.active,
+.reveal-right.active,
+.reveal-zoom.active {
+    transform: translateX(0) scale(1);
+}
+
+
+/* =======================
+   RESPONSIVO
+======================= */
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}

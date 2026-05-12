@@ -1,0 +1,113 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Login - Libras</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- LADO ESQUERDO -->
+        <div class="left-panel">
+            <img src="https://i.pinimg.com/1200x/42/26/17/4226177c723b7198d0e46117113c7fb7.jpg" alt="Ilustração">
+            
+            <div class="left-text">
+                <h1>Bem-vindo</h1>
+                <p>
+                    Entre na plataforma de Libras e continue aprendendo.
+                </p>
+            </div>
+        </div>
+
+        <!-- LADO DIREITO -->
+        <div class="right-panel">
+
+            <!-- LOGIN -->
+            <div class="form-box login-box active">
+
+                <h2>LOGIN</h2>
+
+                <form id="loginForm">
+
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="loginEmail" placeholder="Digite seu email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Senha</label>
+                        <input type="password" id="loginPassword" placeholder="Digite sua senha" required>
+                    </div>
+
+                    <div class="options">
+                        <label>
+                            <input type="checkbox">
+                            Lembrar-me
+                        </label>
+
+                        <a href="#">Esqueceu a senha?</a>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Entrar
+                    </button>
+
+                </form>
+
+                <p class="switch-text">
+                    Não possui conta?
+                    <span id="showRegister">Registrar-se</span>
+                </p>
+
+            </div>
+
+            <!-- REGISTRO -->
+            <div class="form-box register-box">
+
+                <h2>CRIAR CONTA</h2>
+
+                <form id="registerForm">
+
+                    <div class="input-group">
+                        <label>Nome</label>
+                        <input type="text" id="registerName" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="registerEmail" placeholder="Digite seu email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Senha</label>
+                        <input type="password" id="registerPassword" placeholder="Crie uma senha" required>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Registrar
+                    </button>
+
+                </form>
+
+                <p class="switch-text">
+                    Já possui conta?
+                    <span id="showLogin">Entrar</span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

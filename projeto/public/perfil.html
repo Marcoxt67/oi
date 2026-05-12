@@ -1,0 +1,175 @@
+<!-- perfil.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - Comunidade Libras</title>
+
+    <link rel="stylesheet" href="perfil.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="profile-container">
+
+        <!-- BANNER -->
+        <div class="banner" id="bannerPreview">
+
+            <label class="banner-upload">
+                Alterar Banner
+                <input type="file" id="bannerInput" hidden>
+            </label>
+
+        </div>
+
+        <!-- FOTO -->
+        <div class="profile-photo-area">
+
+            <div class="profile-photo-wrapper">
+
+                <img 
+                    src=""
+                    id="profilePreview"
+                    class="profile-photo"
+                >
+
+                <label class="photo-upload">
+                    ✎
+                    <input type="file" id="photoInput" hidden>
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- INFORMAÇÕES -->
+        <div class="profile-info">
+
+            <div class="top-profile">
+
+                <div>
+                    <h1 id="usernameText">Usuário Libras</h1>
+
+                    <p class="username-id">
+                        @usuario.libras
+                    </p>
+                </div>
+
+                <button class="edit-btn" id="saveProfile">
+                    Salvar Perfil
+                </button>
+
+            </div>
+
+            <!-- BIO -->
+            <div class="bio-area">
+
+                <textarea 
+                    id="bioInput"
+                    placeholder="Escreva sua bio..."
+                ></textarea>
+
+            </div>
+
+            <!-- ESTATÍSTICAS -->
+            <div class="stats">
+
+                <div class="stat-card">
+                    <h2 id="daysValue">27</h2>
+                    <p>Dias Seguidos 🔥</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 id="xpValue">1540</h2>
+                    <p>Pontos XP ⭐</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 id="friendsValue">89</h2>
+                    <p>Amigos 👥</p>
+                </div>
+
+            </div>
+
+            <!-- CONFIGURAÇÕES -->
+            <div class="settings-card">
+
+                <h3>Configurações do Perfil</h3>
+
+                <div class="setting-item">
+
+                    <div>
+                        <h4>Conta Pública</h4>
+                        <p>Outros usuários podem ver seu perfil.</p>
+                    </div>
+
+                    <label class="switch">
+                        <input type="checkbox" id="publicToggle" checked>
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+                <div class="setting-item">
+
+                    <div>
+                        <h4>Mostrar Fontes</h4>
+                        <p>Exibir materiais e conteúdos favoritos.</p>
+                    </div>
+
+                    <label class="switch">
+                        <input type="checkbox" id="sourcesToggle" checked>
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- POSTS -->
+            <div class="posts-section">
+
+                <div class="posts-header">
+                    <h3>Publicações</h3>
+                </div>
+
+                <div class="posts-grid">
+
+                    <div class="post-card">
+                        <span>🤟</span>
+                    </div>
+
+                    <div class="post-card">
+                        <span>📚</span>
+                    </div>
+
+                    <div class="post-card">
+                        <span>🎓</span>
+                    </div>
+
+                    <div class="post-card">
+                        <span>💜</span>
+                    </div>
+
+                    <div class="post-card">
+                        <span>🔥</span>
+                    </div>
+
+                    <div class="post-card">
+                        <span>⭐</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="perfil.js"></script>
+
+</body>
+</html>

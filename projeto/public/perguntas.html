@@ -1,0 +1,316 @@
+<!-- pratica.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prática de Libras</title>
+
+    <link rel="stylesheet" href="perguntas.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>🟣 Prática de Libras</h1>
+        <p>Responda as perguntas antes do tempo acabar.</p>
+    </header>
+
+    <!-- TIMER -->
+    <section class="top-info">
+
+        <div class="timer-card">
+            ⏳ <span id="timer">05:00</span>
+        </div>
+
+        <div class="score-card">
+            ⭐ Pontos:
+            <span id="score">0</span>
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+    <main class="quiz-container">
+
+        <div class="quiz-card" id="quiz-card">
+
+            <div class="question-number" id="question-number">
+                Pergunta 1 de 10
+            </div>
+
+            <h2 id="question-title"></h2>
+
+            <img id="question-image" src="" alt="Imagem da pergunta">
+
+            <div class="options" id="options"></div>
+
+            <button id="next-btn" disabled>
+                Próxima →
+            </button>
+
+        </div>
+
+        <!-- RESULTADO -->
+        <div class="result-card hidden" id="result-card">
+
+            <h2>🎉 Prática Finalizada!</h2>
+
+            <p>
+                Sua pontuação:
+            </p>
+
+            <div class="final-score" id="final-score">
+                0/10
+            </div>
+
+        </div>
+
+    </main>
+
+    <script>
+
+        // =========================================
+        // PERGUNTAS
+        // =========================================
+
+        const perguntas = [
+
+            {
+                pergunta: "Qual letra está sendo representada?",
+                imagem: "img/a.jpg",
+                correta: "A",
+                opcoes: ["A", "B", "C", "D"]
+            },
+
+            {
+                pergunta: "Qual sinal está sendo feito?",
+                imagem: "img/oi.jpg",
+                correta: "Oi",
+                opcoes: ["Obrigado", "Oi", "Tchau", "Amigo"]
+            },
+
+            {
+                pergunta: "Qual letra é essa?",
+                imagem: "img/b.jpg",
+                correta: "B",
+                opcoes: ["F", "L", "B", "P"]
+            },
+
+            {
+                pergunta: "Esse sinal significa:",
+                imagem: "img/comer.jpg",
+                correta: "Comer",
+                opcoes: ["Dormir", "Comer", "Estudar", "Trabalhar"]
+            },
+
+            {
+                pergunta: "Qual letra está sendo mostrada?",
+                imagem: "img/c.jpg",
+                correta: "C",
+                opcoes: ["O", "C", "D", "G"]
+            },
+
+            {
+                pergunta: "Esse sinal representa:",
+                imagem: "img/agua.jpg",
+                correta: "Água",
+                opcoes: ["Comer", "Água", "Casa", "Escola"]
+            },
+
+            {
+                pergunta: "Qual letra é essa?",
+                imagem: "img/d.jpg",
+                correta: "D",
+                opcoes: ["Q", "D", "T", "Y"]
+            },
+
+            {
+                pergunta: "Esse sinal significa:",
+                imagem: "img/amigo.jpg",
+                correta: "Amigo",
+                opcoes: ["Família", "Professor", "Amigo", "Criança"]
+            },
+
+            {
+                pergunta: "Qual letra está sendo feita?",
+                imagem: "img/e.jpg",
+                correta: "E",
+                opcoes: ["M", "N", "E", "S"]
+            },
+
+            {
+                pergunta: "Esse sinal significa:",
+                imagem: "img/escola.jpg",
+                correta: "Escola",
+                opcoes: ["Igreja", "Mercado", "Escola", "Trabalho"]
+            }
+
+        ];
+
+        // =========================================
+        // VARIÁVEIS
+        // =========================================
+
+        let perguntaAtual = 0;
+        let pontuacao = 0;
+        let tempo = 300;
+
+        const titulo = document.getElementById("question-title");
+        const imagem = document.getElementById("question-image");
+        const opcoes = document.getElementById("options");
+        const numeroPergunta = document.getElementById("question-number");
+        const nextBtn = document.getElementById("next-btn");
+        const score = document.getElementById("score");
+        const timer = document.getElementById("timer");
+
+        // =========================================
+        // CARREGAR PERGUNTA
+        // =========================================
+
+        function carregarPergunta() {
+
+            const atual = perguntas[perguntaAtual];
+
+            numeroPergunta.innerText =
+                `Pergunta ${perguntaAtual + 1} de ${perguntas.length}`;
+
+            titulo.innerText = atual.pergunta;
+
+            imagem.src = atual.imagem;
+
+            opcoes.innerHTML = "";
+
+            nextBtn.disabled = true;
+
+            atual.opcoes.forEach(opcao => {
+
+                const botao = document.createElement("button");
+
+                botao.innerText = opcao;
+
+                botao.classList.add("option-btn");
+
+                botao.onclick = () => verificarResposta(botao, atual.correta);
+
+                opcoes.appendChild(botao);
+
+            });
+
+            // animação
+            document.getElementById("quiz-card")
+                .classList.add("animate");
+
+            setTimeout(() => {
+                document.getElementById("quiz-card")
+                    .classList.remove("animate");
+            }, 500);
+
+        }
+
+        // =========================================
+        // VERIFICAR
+        // =========================================
+
+        function verificarResposta(botao, correta) {
+
+            const botoes = document.querySelectorAll(".option-btn");
+
+            botoes.forEach(btn => {
+
+                btn.disabled = true;
+
+                if(btn.innerText === correta){
+                    btn.classList.add("correct");
+                }
+
+            });
+
+            if(botao.innerText === correta){
+
+                pontuacao++;
+
+                score.innerText = pontuacao;
+
+            } else {
+
+                botao.classList.add("wrong");
+
+            }
+
+            nextBtn.disabled = false;
+
+        }
+
+        // =========================================
+        // PRÓXIMA
+        // =========================================
+
+        nextBtn.addEventListener("click", () => {
+
+            perguntaAtual++;
+
+            if(perguntaAtual < perguntas.length){
+
+                carregarPergunta();
+
+            } else {
+
+                finalizarQuiz();
+
+            }
+
+        });
+
+        // =========================================
+        // FINALIZAR
+        // =========================================
+
+        function finalizarQuiz(){
+
+            document.getElementById("quiz-card")
+                .classList.add("hidden");
+
+            const result = document.getElementById("result-card");
+
+            result.classList.remove("hidden");
+
+            document.getElementById("final-score")
+                .innerText = `${pontuacao}/10`;
+
+        }
+
+        // =========================================
+        // TIMER
+        // =========================================
+
+        const contador = setInterval(() => {
+
+            let minutos = Math.floor(tempo / 60);
+            let segundos = tempo % 60;
+
+            minutos = minutos < 10 ? "0" + minutos : minutos;
+            segundos = segundos < 10 ? "0" + segundos : segundos;
+
+            timer.innerText = `${minutos}:${segundos}`;
+
+            tempo--;
+
+            if(tempo < 0){
+
+                clearInterval(contador);
+
+                finalizarQuiz();
+
+            }
+
+        }, 1000);
+
+        // iniciar
+        carregarPergunta();
+
+    </script>
+
+</body>
+</html>
